@@ -21,5 +21,6 @@ Deck
 Sideboard
 4 Thoughtsize
 ```
+3. `decklist` from `decklist.txt` is the name you need to insert when asked to enter the deckname
 
 ## Settings
