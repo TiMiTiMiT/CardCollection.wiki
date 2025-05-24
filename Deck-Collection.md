@@ -6,6 +6,7 @@
 3. [Delete deck from your collection](#Delete-deck-from-your-collection)
 
 ## What is the deck collection
+WIP
 
 ## Add deck to your collection
 
