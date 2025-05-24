@@ -40,5 +40,18 @@ Sideboard
 4 Thoughtsize
 ```
 3. The decklist should be in the `decklist` folder. For mor information on that see [Settings](Settings)
+4. Adding a deck to your collection will increase the `InUse` value to track how many cards are in build decks.
+    - Not having enough cards in your collection will not allow you to add the deck 
 
 ## Delete deck from your collection
+
+### Example deleting a deck
+```
+> Enter the name of teh deck you want to delete
+dimir_control
+> Are you sure you want to delete dimir_control? (y/n)
+y
+```
+
+Notes:
+1. Deleting a deck will remove the copies from the `InUse` value
