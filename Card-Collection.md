@@ -56,6 +56,9 @@ d
 ## Import/Export collection
 - You can import and export your collection into a text file. This allows for simple migration of your collection onto a new device.
     - The files will be saved in the collection directory. For information on the collections folder see [Settings](Settings)
+    - When exporting the file will be named `Collection_{Game}_Export.txt`
+        - {Game} will be e.g. MTG or another game if it is supported.
+    - When importing your collection the file with the same name as when exporting will be used.
 - The file created when exporting/ used whee importing is a text file. It looks like followed:
     - CARDNAME:QUANTITY
 ```
