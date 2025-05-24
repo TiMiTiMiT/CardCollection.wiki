@@ -8,9 +8,13 @@
 5. [Import/Export collection](#Import/Export-collection)
 
 ## What is the card collection
-wip
+The card collection allows you to add your cards to keep track of your collection. It will sync with your [deck collection](Deck-Collection) to keep track how many copies you currently use in build decks.
 
 ## Adding cards to the collection
+- When adding a card to your collection just enter the name and amount of copies you own.
+    - Make sure that the name is spelled correctly. When typing a card name, the collection checks by using Scryfall if the card really exists, so no accidental typos sneak into your collection.
+- When adding adventure cards, only the name of the permanent will be saved into your collection. 
+
 ### Example Dialog
 ```cmd
 > What is the name of the card you want to add?
@@ -18,9 +22,6 @@ Duress
 > What is the amount of copies you own?
 4
 ```
-### Notes
-1. The cardname must be written correct and exist in the scryfall database
-2. When adding adventurecards, the name in the collection will only be the creature name and not include the adventure spell 
 
 ## Remove cards from the collection
 
@@ -53,8 +54,18 @@ d
 ```
 
 ## Import/Export collection
+- You can import and export your collection into a text file. This allows for simple migration of your collection onto a new device.
+    - The files will be saved in the collection directory. For information on the collections folder see [Settings](Settings)
+- The file created when exporting/ used whee importing is a text file. It looks like followed:
+    - CARDNAME:QUANTITY
+```
+Tyvar's Stand:2
+Tail Swipe:2
+Green Sun's Twilight:1
+Arachnoid Adaptation:4
+```
 
-### Example `import` Dialog
+### Example `import` your collection
 ```cmd
 > Make sure a txt file to import your collection from is in the collection folder.
 > THIS WILL DELETE ALL CURRENT CARDS FROM YOUR COLLECTION!
@@ -64,19 +75,8 @@ y
 > Importing deck, plese wait...
 ```
 
-### Example `export` Dialog
+### Example `export` your collection
 ```cmd
 > A txt file with the export will be created in the collections folder.
 > Press any key to continue
-```
-
-### Notes
-- For information on the collections folder check [Settings](Settings)
-- The file created when exportinmg/ used whe importing is a txt file. It looks like followes:
-    - CARDNAME:QUANTITY
-```
-Tyvar's Stand:2
-Tail Swipe:2
-Green Sun's Twilight:1
-Arachnoid Adaptation:4
 ```
