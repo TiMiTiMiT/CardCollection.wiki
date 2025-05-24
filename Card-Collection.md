@@ -62,3 +62,11 @@ y
 
 ### Notes
 - For information on the collections folder check [Settings](Settings)
+- The file created when exportinmg/ used whe importing is a txt file. It looks like followes:
+    - CARDNAME:QUANTITY
+```
+Tyvar's Stand:2
+Tail Swipe:2
+Green Sun's Twilight:1
+Arachnoid Adaptation:4
+```
