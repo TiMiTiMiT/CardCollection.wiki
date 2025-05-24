@@ -14,8 +14,51 @@ Duress
 
 ## Remove cards from the collection
 
+### Example Dialog
+```cmd
+> What is the name of the card you want to remove?
+Duress
+```
+
 ## Change the amount of copies of a card in the collection
 
-## Import collection
+### Example Dialog `increase` amount
+```cmd
+> What is the name of the card you want to change the quantity of?
+Duress
+> do you want to increase or decrease the amount? (i/d)
+i
+> By what value do you want to increase/decrease the amount?
+2
+```
 
-## Export collection
+### Example Dialog `decrease` amount
+```cmd
+> What is the name of the card you want to change the quantity of?
+Duress
+> do you want to increase or decrease the amount? (i/d)
+d
+> By what value do you want to increase/decrease the amount?
+3
+```
+
+## Import/Export collection
+
+### Example `import` Dialog
+```cmd
+> Make sure a txt file to import your collection from is in the collection folder.
+> THIS WILL DELETE ALL CURRENT CARDS FROM YOUR COLLECTION!
+> For more information check the github wiki.
+> Do you want to continue? (y/n)
+y
+> Importing deck, plese wait...
+```
+
+### Example `export` Dialog
+```cmd
+> A txt file with the export will be created in the collections folder.
+> Press any key to continue
+```
+
+### Notes
+- For information on the collections folder check [Settings](Settings)
