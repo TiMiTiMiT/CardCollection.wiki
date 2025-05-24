@@ -6,34 +6,13 @@
 3. [Delete deck from your collection](#Delete-deck-from-your-collection)
 
 ## What is the deck collection
-WIP
+Import decks from a text file into your deck collection to keep track of build decks.
+When importing a deck, the collection automatically checks if you have enough of the needed cards in your collection.
 
 ## Add deck to your collection
-
-### 60 card deck example
-```
-> Create a txt file in the Decklist folder and enter the name if the file. For more informationcheck the github wiki
-> Enter the Deck name
-dimir_control
-> What is the vaild format of the deck?
-Pioneer
-```
-
-### Example where `Format` is `Commander`
-```
-> Create a txt file in the Decklist folder and enter the name if the file. For more informationcheck the github wiki
-> Enter the Deck name
-esper_precon
-> What is the vaild format of the deck?
-Commander
-> Who is the commadner of the deck
-Marneus Calgar
-```
-
-### Notes
-1. When importing a deck from a file, the file name must be the deckname.
-    - In the examples above it would be `dimir_control.txt` or `esper_precon.txt`
-2. The file will consist of (short example below):
+1. Create a decklist in the decklist directory. For more information about the directory see [Settings](Settings)
+    - The name of the file is the deckname you will need to enter when importing the deck into your collection
+    - The file will consist of (short example below):
     - Deck
     - followed by 1 line for each card and the number of copies in the deck
     - Sideboard (optional)
@@ -47,19 +26,37 @@ Deck
 Sideboard
 4 Thoughtsize
 ```
-3. The decklist should be in the `decklist` folder. For mor information on that see [Settings](Settings)
-4. Adding a deck to your collection will increase the `InUse` value to track how many cards are in build decks.
-    - Not having enough cards in your collection will not allow you to add the deck 
+2. To add a deck to your collection you will need the quantity of copies of every card in your card collection
+3. When adding a deck the `InUse` value of every card will be increased by the amount of copies in the deck.
+    - If the difference between the amount of copies `InUse` and the quantity of cards is to low, the deck cant be added
+
+### Example dialog for adding a 60 card deck
+```
+> Create a txt file in the decklist folder and enter the name if the file. For more information check the github wiki
+> Enter the Deck name
+dimir_control
+> What is the valid format of the deck?
+Pioneer
+```
+
+### Example for adding a commander deck
+```
+> Create a txt file in the decklist folder and enter the name if the file. For more information check the github wiki
+> Enter the Deck name
+esper_precon
+> What is the vaild format of the deck?
+Commander
+> Who is the commander of the deck
+Marneus Calgar
+```
 
 ## Delete deck from your collection
+1. When deleting a deck, the `InUse` value of every card in the deck will be decreased for the amount of copies in the deck
 
-### Example deleting a deck
+### Example for deleting a deck
 ```
 > Enter the name of teh deck you want to delete
 dimir_control
 > Are you sure you want to delete dimir_control? (y/n)
 y
 ```
-
-Notes:
-1. Deleting a deck will remove the copies from the `InUse` value
