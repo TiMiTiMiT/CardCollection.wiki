@@ -14,6 +14,7 @@ The card collection allows you to add your cards to keep track of your collectio
 - When adding a card to your collection just enter the name and amount of copies you own.
     - Make sure that the name is spelled correctly. When typing a card name, the collection checks by using Scryfall if the card really exists, so no accidental typos sneak into your collection.
 - When adding adventure cards, only the name of the permanent will be saved into your collection. 
+    - e.g. to add `Virtue of Persistence // Locthwain Scorn` you only need `Virtue of Persistence` and that will be the name saved
 
 ### Example Dialog
 ```cmd
