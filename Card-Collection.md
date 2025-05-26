@@ -84,7 +84,7 @@ y
 > Press any key to continue
 ```
 
-##Special-Interactions
+## Special-Interactions
 
 ### Adventure Cards
 - Adventure Cards contain 2 spells. A permanent (e.g. `Virtue of Persistence`) and a instant/sorcery (e.g. `Locthwain Scorn`).
