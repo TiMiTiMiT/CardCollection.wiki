@@ -6,6 +6,7 @@
 3. [Remove cards from the collection](#Remove-cards-from-the-collection)
 4. [Change the amount of copies of a card in the collection](#Change-the-amount-of-copies-of-a-card-in-the-collection)
 5. [Import/Export collection](#Import/Export-collection)
+5. [Special Interactions](#Special-Interactions)
 
 ## What is the card collection
 The card collection allows you to add your cards to keep track of your collection. It will sync with your [deck collection](Deck-Collection) to keep track how many copies you currently use in build decks.
@@ -13,8 +14,6 @@ The card collection allows you to add your cards to keep track of your collectio
 ## Adding cards to the collection
 - When adding a card to your collection just enter the name and amount of copies you own.
     - Make sure that the name is spelled correctly. When typing a card name, the collection checks by using Scryfall if the card really exists, so no accidental typos sneak into your collection.
-- When adding adventure cards, only the name of the permanent will be saved into your collection. 
-    - e.g. to add `Virtue of Persistence // Locthwain Scorn` you only need `Virtue of Persistence` and that will be the name saved
 
 ### Example Dialog
 ```cmd
@@ -84,3 +83,10 @@ y
 > A txt file with the export will be created in the collections folder.
 > Press any key to continue
 ```
+
+##Special-Interactions
+
+### Adventure Cards
+- Adventure Cards contain 2 spells. A permanent (e.g. `Virtue of Persistence`) and a instant/sorcery (e.g. `Locthwain Scorn`).
+- When adding a adventure card to your collection, only the name of the permanent is needed.
+- Also when searching for the card in your collection, only search for the name of the permanent.
